@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.3] - 2026-12-04
+
 ### Security
 
 - `ws` 8.23.1 in the lock (GHSA-37g9-w4hg-h9qr, memory exhaustion from unbounded pong replies; dependency of the integration SDK).
@@ -41,6 +43,7 @@ the notes of the version's GitHub Release.
 - A loop guard: 3 sends within 5 minutes each called less than 15 s after an event received stop
   every send for 30 minutes (a scene waiting longer escapes it; only the caps stop it).
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-zapier/compare/v0.1.2...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-zapier/compare/v0.1.3...HEAD
+[0.1.3]: https://github.com/LM1LC3N7/gladys-zapier/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/LM1LC3N7/gladys-zapier/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-zapier/releases/tag/v0.1.1
