@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.4] - 2026-12-09
+
 ### Changed
 
 - Trademark notice for Zapier (no logo: its terms grant no right to use its marks)
@@ -47,7 +49,8 @@ the notes of the version's GitHub Release.
 - A loop guard: 3 sends within 5 minutes each called less than 15 s after an event received stop
   every send for 30 minutes (a scene waiting longer escapes it; only the caps stop it).
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-zapier/compare/v0.1.3...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-zapier/compare/v0.1.4...HEAD
+[0.1.4]: https://github.com/LM1LC3N7/gladys-zapier/compare/v0.1.3...v0.1.4
 [0.1.3]: https://github.com/LM1LC3N7/gladys-zapier/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/LM1LC3N7/gladys-zapier/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-zapier/releases/tag/v0.1.1
