@@ -17,3 +17,5 @@ which service is called.
 
 Events from Zapier arrive through the webhook relay of Gladys Plus, provided by the Gladys core and
 the SDK (`@gladysassistant/integration-sdk`, Apache-2.0).
+
+Zapier and its logo are trademarks of Zapier Inc.. This integration is unofficial and is not affiliated with, endorsed or sponsored by Zapier Inc..

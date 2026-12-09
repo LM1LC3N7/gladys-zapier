@@ -32,6 +32,7 @@
 
 ## Decisions
 
+- **Logo (2026-12-09)**: none (forbidden / unreadable): https://zapier.com/legal/terms-of-service §7(c) grants no right to use Zapier trademarks without prior written consent, and https://zapier.com/brand (brand guidelines) is a script-rendered page with no readable text; holder Zapier Inc. read in the footer of https://zapier.com. Trademark notice added.
 - **Version 0.1.0** set once by hand when leaving the template (package, lock file, manifest,
   image tag `ghcr.io/lm1lc3n7/gladys-zapier:0.1.0`, User-Agent in `src/constants.js`); the Release
   workflow owns it from now on.

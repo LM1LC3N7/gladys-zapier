@@ -103,3 +103,5 @@ Zap avant l'arrêt.
 - **401/403** ne sont pas pris pour un refus du hook.
 - `/data` illisible : rien n'est envoyé (les exécutions comptées sont inconnues) ; relu toutes les
   10 s, jamais écrasé.
+
+Zapier et son logo sont des marques de Zapier Inc.. Cette intégration est non officielle, sans lien avec Zapier Inc. ni approuvée par Zapier Inc..

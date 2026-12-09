@@ -95,3 +95,5 @@ scene, then save the configuration to resume at once.
 - **401/403** are not taken as a refusal of the hook.
 - `/data` unreadable: nothing is sent (the runs counted are unknown); read again every 10 s, never
   overwritten.
+
+Zapier and its logo are trademarks of Zapier Inc.. This integration is unofficial and is not affiliated with, endorsed or sponsored by Zapier Inc..
